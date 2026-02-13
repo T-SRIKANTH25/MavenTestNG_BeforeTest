@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-11-07T08:14:26 IST" name="Suite" finished-at="2024-11-07T08:14:26 IST" duration-ms="679">
+    <groups>
+    </groups>
+    <test started-at="2024-11-07T08:14:26 IST" name="TestModule1" finished-at="2024-11-07T08:14:26 IST" duration-ms="211">
+      <class name="BeforeTest1.Class2">
+        <test-method is-config="true" signature="ClassBefore1()[pri:0, instance:BeforeTest1.Class2@9d5509a]" started-at="2024-11-07T08:14:26 IST" name="ClassBefore1" finished-at="2024-11-07T08:14:26 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassBefore1 -->
+        <test-method signature="ClassTwo()[pri:0, instance:BeforeTest1.Class2@9d5509a]" started-at="2024-11-07T08:14:26 IST" name="ClassTwo" finished-at="2024-11-07T08:14:26 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassTwo -->
+      </class> <!-- BeforeTest1.Class2 -->
+      <class name="BeforeTest2.Class3">
+        <test-method signature="ClassThree()[pri:0, instance:BeforeTest2.Class3@179ece50]" started-at="2024-11-07T08:14:26 IST" name="ClassThree" finished-at="2024-11-07T08:14:26 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassThree -->
+      </class> <!-- BeforeTest2.Class3 -->
+      <class name="BeforeTest1.Class1">
+        <test-method signature="ClassOne()[pri:0, instance:BeforeTest1.Class1@51399530]" started-at="2024-11-07T08:14:26 IST" name="ClassOne" finished-at="2024-11-07T08:14:26 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassOne -->
+      </class> <!-- BeforeTest1.Class1 -->
+    </test> <!-- TestModule1 -->
+    <test started-at="2024-11-07T08:14:26 IST" name="TestModule2" finished-at="2024-11-07T08:14:26 IST" duration-ms="81">
+      <class name="BeforeTest3.Class6">
+        <test-method signature="ClassSix()[pri:0, instance:BeforeTest3.Class6@bccb269]" started-at="2024-11-07T08:14:26 IST" name="ClassSix" finished-at="2024-11-07T08:14:26 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassSix -->
+      </class> <!-- BeforeTest3.Class6 -->
+      <class name="BeforeTest3.Class5">
+        <test-method is-config="true" signature="ClassBefore1()[pri:0, instance:BeforeTest3.Class5@66d18979]" started-at="2024-11-07T08:14:26 IST" name="ClassBefore1" finished-at="2024-11-07T08:14:26 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassBefore1 -->
+        <test-method signature="ClassFive()[pri:0, instance:BeforeTest3.Class5@66d18979]" started-at="2024-11-07T08:14:26 IST" name="ClassFive" finished-at="2024-11-07T08:14:26 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassFive -->
+      </class> <!-- BeforeTest3.Class5 -->
+      <class name="BeforeTest2.Class4">
+        <test-method signature="ClassFour()[pri:0, instance:BeforeTest2.Class4@6913c1fb]" started-at="2024-11-07T08:14:26 IST" name="ClassFour" finished-at="2024-11-07T08:14:26 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClassFour -->
+      </class> <!-- BeforeTest2.Class4 -->
+    </test> <!-- TestModule2 -->
+  </suite> <!-- Suite -->
+</testng-results>
